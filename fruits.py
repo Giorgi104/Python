@@ -9,7 +9,6 @@
 # შედეგი:
 #
 # {'banana': 2, 'apple': 1}
-from kk import number
 
 #i create empty dictionary
 fruit_dictionary = dict()

@@ -13,7 +13,7 @@ def snake(text):
                new += "_" + x.lower()
         else:
             new += x
-    return new
+    return new.lstrip("_").rstrip("_")
 
 
 

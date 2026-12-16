@@ -1,11 +1,11 @@
 import random
 
 from faker import  Faker
-
+fake = Faker()
 def main(num:int)->list:
     students = []
     def generate(k):
-        fake = Faker()
+
         student = {
                  "ID": k,
                      "first_name": fake.first_name(),
@@ -15,7 +15,6 @@ def main(num:int)->list:
         return student
     for x in range(num):
         students.append(generate(x+1))
-
 
     return students
 

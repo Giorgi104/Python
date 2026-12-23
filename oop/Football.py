@@ -11,23 +11,19 @@ class FootballTeam:
     player_age: int,player_nationality: str,player_goals: int = 0)-> None:
 
 
-        self.pName = player_name
-        self.position = player_position
-        self.number = player_number
-        self.age = player_age
-        self.nationality = player_nationality
-        self.goals = player_goals
-
+            def add_player(self,player_name: str,player_position: str,player_number: int,
+    player_age: int,player_nationality: str,player_goals: int = 0)-> None:
+        
         player = {
-            'name' : self.pName,
-            'position' : self.position,
-            "number": self.number,
-            "age":self.age,
-            "nationality" : self.nationality ,
-            'goals': self.goals
+            'name' : player_name,
+            'position' : player_position,
+            "number": player_number,
+            "age":player_age,
+            "nationality" : player_nationality ,
+            'goals': player_goals
         }
-        self.players.append(player)
 
+        self.players.append(player)
     #მოთამაშის წაშლა - მოთამაშე უნდა წაიშალოს სიიდან სათამაშო ნომრის მიხედვით
     def delete_player(self, num: int)-> None:
         for player in self.players:
